@@ -1,0 +1,12 @@
+
+{
+  "name": "student-continuous-integration-project",
+  "version": "1.0.0",
+  "description": "CMSC 426 Jenkins Continuous Integration Assignment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "license": "UNLICENSED"
+}
