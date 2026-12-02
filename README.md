@@ -39,3 +39,7 @@ The automated tests verify that the application correctly adds positive and nega
 Jenkins retrieves the application from GitHub and executes the automated tests.
 
 A successful build indicates that all tests passed. A failed build indicates that one or more tests failed.
+
+# CI Automation Test
+
+This update verifies that pushing a change to GitHub automatically triggers a Jenkins build.
